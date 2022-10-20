@@ -48,10 +48,8 @@ To learn more about the Export Solution requests refer to [ExportSolutionRequest
 ![AlbanianSolutionPackager Pack](https://user-images.githubusercontent.com/78443274/196915622-b884fed4-93c5-429e-8679-c810d9e3b286.png)
 ---
 ### Import Solution into CRM? checkbox
-Import Solution into CRM? checkbox if checked allows you to 
-
-
-
+Import Solution into CRM? checkbox if checked allows you to import Solution to the CRM. Also, you can choose Import Solution Request from the list.
+To learn more about the Export Solution requests refer to [ImportSolutionRequest Class](https://learn.microsoft.com/en-us/dotnet/api/microsoft.crm.sdk.messages.importsolutionrequest?view=dataverse-sdk-latest)
 
 ## Settings
 
