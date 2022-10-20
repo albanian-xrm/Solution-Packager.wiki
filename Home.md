@@ -49,7 +49,7 @@ To learn more about the Export Solution requests refer to [ExportSolutionRequest
 ---
 ### Import Solution into CRM? checkbox
 Import Solution into CRM? checkbox if checked allows you to import Solution to the CRM. Also, you can choose Import Solution Request from the list.
-To learn more about the Export Solution requests refer to [ImportSolutionRequest Class](https://learn.microsoft.com/en-us/dotnet/api/microsoft.crm.sdk.messages.importsolutionrequest?view=dataverse-sdk-latest)
+To learn more about the Export Solution requests refer to [ImportSolutionRequest Class](https://learn.microsoft.com/en-us/dotnet/api/microsoft.crm.sdk.messages.importsolutionrequest?view=dataverse-sdk-latest).
 
 ## Settings
 
